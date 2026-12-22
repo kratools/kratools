@@ -255,6 +255,14 @@ body {
     border-bottom: 1px solid var(--color-gris-claro);
 }
 
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 15px;
+    background: #f8f9fa;
+}
+
 .product-info {
     padding: 24px;
     display: flex;
