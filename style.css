@@ -66,15 +66,17 @@ body {
 
 .banner {
     width: 100%;
+    max-height: 350px;
     overflow: hidden;
     line-height: 0;
 }
 
 .banner-image {
     width: 100%;
-    height: auto;
-    display: block;
+    height: 350px;
     object-fit: cover;
+    object-position: center;
+    display: block;
 }
 
 /* ========================================
